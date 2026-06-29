@@ -3,6 +3,7 @@
 Project ini dibuat untuk menampilkan direktori user dan postingan-postingannya. Dibangun full menggunakan Flutter.
 
 ![Demo Aplikasi](lib/assets/demo.gif)
+![Demo Aplikasi](lib/assets/demo.gif)
 
 ## 1. Kenapa memilih Provider?
 
